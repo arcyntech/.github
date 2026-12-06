@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://github.com/arcyntech/bangladesh-kit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=arcyntech&repo=bangladesh-kit&theme=tokyonight&hide_border=true&bg_color=03040b&title_color=00f0ff&icon_color=ff3cac" alt="bangladesh-kit" /></a>
-  <a href="https://github.com/arcyntech/claude-skills"><img src="https://github-readme-stats.vercel.app/api/pin/?username=arcyntech&repo=claude-skills&theme=tokyonight&hide_border=true&bg_color=03040b&title_color=00f0ff&icon_color=ff3cac" alt="claude-skills" /></a>
+  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="https://github-readme-stats.vercel.app/api/pin/?username=arcyntech&repo=claude-code-ship-to-production&theme=tokyonight&hide_border=true&bg_color=03040b&title_color=00f0ff&icon_color=ff3cac" alt="claude-code-ship-to-production" /></a>
 </p>
 
 - **[bangladesh-kit](https://github.com/arcyntech/bangladesh-kit)**: zero-dependency npm toolkit for Bangladesh.
@@ -47,7 +47,7 @@
   - `bd-phone`: +880 number checks and operator lookup.
   - `bd-geo`: the 8 divisions and 64 districts.
   - `bangladesh-mcp`: an MCP server so AI agents can use all three.
-- **[claude-skills](https://github.com/arcyntech/claude-skills)**: a Claude Code plugin of production-grade skills, subagents and commands for shipping web, mobile and desktop apps.
+- **[claude-code-ship-to-production](https://github.com/arcyntech/claude-code-ship-to-production)**: a Claude Code plugin of production-grade skills, subagents and commands for shipping web, mobile and desktop apps.
 
 ## 🧰 Tech we trust
 
