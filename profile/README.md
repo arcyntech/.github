@@ -1,4 +1,4 @@
-<a href="https://arcyntech.com"><img src="./assets/header.svg" alt="Arcyn Tech — research-led software engineering" width="100%" /></a>
+<a href="https://arcyntech.com"><img src="./assets/header-v2.svg" alt="Arcyn Tech — research-led software engineering" width="100%" /></a>
 
 <p align="center">
   <a href="https://arcyntech.com"><img src="https://img.shields.io/badge/arcyntech.com-Visit%20website-8daab2?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=03192a" alt="Website" /></a>
@@ -14,11 +14,11 @@
 
 ## ⚡ What we build
 
-<img src="./assets/services.svg" alt="SaaS platforms · Custom software · Mobile apps · Websites · Desktop apps · AI & automation · Payments · Cloud & DevOps" width="100%" />
+<img src="./assets/services-v2.svg" alt="SaaS platforms · Custom software · Mobile apps · Websites · Desktop apps · AI & automation · Payments · Cloud & DevOps" width="100%" />
 
 ## 🧭 How we work
 
-<img src="./assets/process.svg" alt="Discover → Design → Build → Test → Launch → Scale" width="100%" />
+<img src="./assets/process-v2.svg" alt="Discover → Design → Build → Test → Launch → Scale" width="100%" />
 
 <table>
   <tr>
@@ -38,8 +38,8 @@
 ## 🌍 Open source
 
 <p align="center">
-  <a href="https://github.com/arcyntech/bangladesh-kit"><img src="./assets/card-bangladesh-kit.svg" width="48%" alt="bangladesh-kit" /></a>
-  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="./assets/card-ship-to-production.svg" width="48%" alt="claude-code-ship-to-production" /></a>
+  <a href="https://github.com/arcyntech/bangladesh-kit"><img src="./assets/card-bangladesh-kit-v2.svg" width="48%" alt="bangladesh-kit" /></a>
+  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="./assets/card-ship-to-production-v2.svg" width="48%" alt="claude-code-ship-to-production" /></a>
 </p>
 
 - **[bangladesh-kit](https://github.com/arcyntech/bangladesh-kit)**: zero-dependency npm toolkit for Bangladesh.
@@ -64,6 +64,6 @@
 
 **[arcyntech.com](https://arcyntech.com)** · **contact@arcyntech.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:03192a,50:062a42,100:8daab2" width="100%" alt="" />
+
 
 </div>
