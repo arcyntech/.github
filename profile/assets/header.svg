@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03040b"/><stop offset=".55" stop-color="#0b0f2a"/><stop offset="1" stop-color="#050816"/></linearGradient>
+ <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff3cac"/>
+  <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1d2550" stroke-width="1"/></pattern>
+ <radialGradient id="g1"><stop offset="0" stop-color="#00f0ff" stop-opacity=".45"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g2"><stop offset="0" stop-color="#ff3cac" stop-opacity=".35"/><stop offset="1" stop-color="#ff3cac" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <mask id="m"><rect width="1200" height="320" fill="url(#fade)"/></mask>
+ <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#grid)" mask="url(#m)" opacity=".7"/>
+<circle cx="170" cy="70" r="190" fill="url(#g1)"><animate attributeName="cx" values="170;260;170" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="1040" cy="260" r="210" fill="url(#g2)"><animate attributeName="cx" values="1040;940;1040" dur="14s" repeatCount="indefinite"/></circle>
+<rect x="0" y="0" width="1200" height="2" fill="#00f0ff" opacity=".22"><animate attributeName="y" values="0;318;0" dur="6s" repeatCount="indefinite"/></rect>
+<g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" fill="#5b6bb5" font-size="13">
+ <text x="40" y="40">&gt; arcyn.init()</text><text x="1160" y="40" text-anchor="end">v2026 // online ●</text>
+ <text x="40" y="296">dhaka · bangladesh 🇧🇩</text><text x="1160" y="296" text-anchor="end">arcyntech.com</text>
+</g>
+<text x="600" y="160" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="92" font-weight="900" letter-spacing="14" fill="url(#tx)" filter="url(#glow)">ARCYN TECH</text>
+<text x="600" y="212" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="24" fill="#c9d4ff" letter-spacing="3">RESEARCH-LED SOFTWARE ENGINEERING</text>
+<g font-family="'JetBrains Mono',Consolas,monospace" font-size="15" fill="#00f0ff" text-anchor="middle">
+ <text x="600" y="250">SaaS  ◆  Software  ◆  Mobile apps  ◆  Websites  ◆  AI<tspan fill="#ff3cac">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</g>
+</svg>

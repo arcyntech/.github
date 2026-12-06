@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140"><defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="110" y1="0" x2="1090" y2="0"><stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff3cac"/></linearGradient></defs>
+<rect width="1200" height="140" rx="18" fill="#03040b"/>
+<line x1="110" y1="60" x2="1090" y2="60" stroke="url(#l)" stroke-width="3" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" values="32;0" dur="1.2s" repeatCount="indefinite"/></line>
+<circle cx="110" cy="60" r="17" fill="#060918" stroke="url(#l)" stroke-width="3"/><circle cx="110" cy="60" r="6" fill="#00f0ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="110" y="108" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#dfe6ff" letter-spacing="2">DISCOVER</text>
+<circle cx="306" cy="60" r="17" fill="#060918" stroke="url(#l)" stroke-width="3"/><circle cx="306" cy="60" r="6" fill="#00f0ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="306" y="108" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#dfe6ff" letter-spacing="2">DESIGN</text>
+<circle cx="502" cy="60" r="17" fill="#060918" stroke="url(#l)" stroke-width="3"/><circle cx="502" cy="60" r="6" fill="#00f0ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="502" y="108" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#dfe6ff" letter-spacing="2">BUILD</text>
+<circle cx="698" cy="60" r="17" fill="#060918" stroke="url(#l)" stroke-width="3"/><circle cx="698" cy="60" r="6" fill="#00f0ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<text x="698" y="108" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#dfe6ff" letter-spacing="2">TEST</text>
+<circle cx="894" cy="60" r="17" fill="#060918" stroke="url(#l)" stroke-width="3"/><circle cx="894" cy="60" r="6" fill="#00f0ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<text x="894" y="108" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#dfe6ff" letter-spacing="2">LAUNCH</text>
+<circle cx="1090" cy="60" r="17" fill="#060918" stroke="url(#l)" stroke-width="3"/><circle cx="1090" cy="60" r="6" fill="#00f0ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="2.0s" repeatCount="indefinite"/></circle>
+<text x="1090" y="108" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#dfe6ff" letter-spacing="2">SCALE</text>
+</svg>
