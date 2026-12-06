@@ -14,6 +14,23 @@
 
 ---
 
+## 🛠️ What we build
+
+<table>
+  <tr>
+    <td align="center" width="25%">☁️<br/><b>SaaS platforms</b><br/><sub>Multi-tenant products with subscriptions, roles, billing & dashboards — built to scale.</sub></td>
+    <td align="center" width="25%">🧩<br/><b>Custom software</b><br/><sub>ERP, CRM, HR & payroll, POS, inventory, accounts — shaped around how your business works.</sub></td>
+    <td align="center" width="25%">📱<br/><b>Mobile apps</b><br/><sub>Android & iOS from one Flutter codebase — offline-ready, push notifications, GPS & QR.</sub></td>
+    <td align="center" width="25%">🌐<br/><b>Websites</b><br/><sub>Fast, SEO-ready, responsive sites — business, e-commerce, education, landing pages.</sub></td>
+  </tr>
+  <tr>
+    <td align="center">🖥️<br/><b>Desktop apps</b><br/><sub>Windows & macOS apps with auto-update and offline mode.</sub></td>
+    <td align="center">🤖<br/><b>AI & automation</b><br/><sub>AI agents, chatbots, Claude skills & MCP servers wired into your workflow.</sub></td>
+    <td align="center">💳<br/><b>Payments</b><br/><sub>bKash, Nagad, Rocket, cards & SSLCommerz — verified and reconciled.</sub></td>
+    <td align="center">🚀<br/><b>Cloud & DevOps</b><br/><sub>Docker, CI/CD, HTTPS, backups and monitoring on your own servers.</sub></td>
+  </tr>
+</table>
+
 ## 🚀 Our products
 
 | | Product | What it does |
@@ -74,7 +91,7 @@ idea ──▶ design ──▶ build ──▶ test (1,800+ automated checks) �
 
 ## 🤝 Work with us
 
-Need a business platform, a mobile app, a desktop app or an AI agent that actually ships?
+Need a SaaS product, custom software, a mobile app, a website or an AI agent that actually ships?
 **[arcyntech.com](https://arcyntech.com)** · **contact@arcyntech.com**
 
 <p align="center">
