@@ -1,13 +1,13 @@
 <a href="https://arcyntech.com"><img src="./assets/header.svg" alt="Arcyn Tech — research-led software engineering" width="100%" /></a>
 
 <p align="center">
-  <a href="https://arcyntech.com"><img src="https://img.shields.io/badge/arcyntech.com-Visit%20website-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=03040b" alt="Website" /></a>
-  <a href="mailto:contact@arcyntech.com"><img src="https://img.shields.io/badge/contact%40arcyntech.com-Start%20a%20project-7c5cff?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=03040b" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Made%20in-Bangladesh-ff3cac?style=for-the-badge&logoColor=white&labelColor=03040b" alt="Made in Bangladesh" />
+  <a href="https://arcyntech.com"><img src="https://img.shields.io/badge/arcyntech.com-Visit%20website-8daab2?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=03192a" alt="Website" /></a>
+  <a href="mailto:contact@arcyntech.com"><img src="https://img.shields.io/badge/contact%40arcyntech.com-Start%20a%20project-062a42?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=03192a" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Made%20in-Bangladesh-0c3a5a?style=for-the-badge&logoColor=white&labelColor=03192a" alt="Made in Bangladesh" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=700&color=00F0FF&center=true&vCenter=true&width=760&lines=%3E+We+turn+ideas+into+software+that+runs+businesses.;%3E+SaaS+%C2%B7+Custom+software+%C2%B7+Mobile+apps+%C2%B7+Websites;%3E+Web+%E2%86%92+Android+%E2%86%92+iOS+%E2%86%92+Windows+%E2%86%92+macOS;%3E+AI-native+engineering%2C+shipped+to+production." alt="Arcyn Tech" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=700&color=8DAAB2&center=true&vCenter=true&width=760&lines=%3E+We+turn+ideas+into+software+that+runs+businesses.;%3E+SaaS+%C2%B7+Custom+software+%C2%B7+Mobile+apps+%C2%B7+Websites;%3E+Web+%E2%86%92+Android+%E2%86%92+iOS+%E2%86%92+Windows+%E2%86%92+macOS;%3E+AI-native+engineering%2C+shipped+to+production." alt="Arcyn Tech" />
 </p>
 
 <br/>
@@ -38,8 +38,8 @@
 ## 🌍 Open source
 
 <p align="center">
-  <a href="https://github.com/arcyntech/bangladesh-kit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=arcyntech&repo=bangladesh-kit&theme=tokyonight&hide_border=true&bg_color=03040b&title_color=00f0ff&icon_color=ff3cac" alt="bangladesh-kit" /></a>
-  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="https://github-readme-stats.vercel.app/api/pin/?username=arcyntech&repo=claude-code-ship-to-production&theme=tokyonight&hide_border=true&bg_color=03040b&title_color=00f0ff&icon_color=ff3cac" alt="claude-code-ship-to-production" /></a>
+  <a href="https://github.com/arcyntech/bangladesh-kit"><img src="./assets/card-bangladesh-kit.svg" width="48%" alt="bangladesh-kit" /></a>
+  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="./assets/card-ship-to-production.svg" width="48%" alt="claude-code-ship-to-production" /></a>
 </p>
 
 - **[bangladesh-kit](https://github.com/arcyntech/bangladesh-kit)**: zero-dependency npm toolkit for Bangladesh.
@@ -64,6 +64,6 @@
 
 **[arcyntech.com](https://arcyntech.com)** · **contact@arcyntech.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00f0ff,50:7c5cff,100:ff3cac" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:03192a,50:062a42,100:8daab2" width="100%" alt="" />
 
 </div>
