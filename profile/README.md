@@ -14,6 +14,14 @@
 
 ---
 
+## 🚀 Our products
+
+| | Product | What it does |
+|---|---|---|
+| 🌐 | [**arcyntech.com**](https://arcyntech.com) | Arcyn Tech — research-led software engineering: SaaS, web, mobile, desktop & AI. |
+| 📖 | [**Vocabulary Academy**](https://vocabulary.academy) | Learn 15,000+ English words with Bangla meaning, pronunciation and examples — 10-minute daily lessons, quizzes and smart review for IELTS, TOEFL, GRE, GMAT & SAT. |
+| 🏢 | [**Arcyn Office**](#-arcyn-office) | The all-in-one business platform below — HR, attendance, CRM, projects & accounts. |
+
 ## 🏢 Arcyn Office
 
 **One platform to run the whole company** — HR, QR & GPS attendance, payroll, CRM & sales pipeline, projects & sprints, support tickets, invoices and full accounts. Industry editions adapt the words, roles and dashboards to how *your* business actually works.
