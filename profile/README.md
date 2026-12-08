@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://github.com/arcyntech/bangladesh-kit"><img src="./assets/card-bangladesh-kit-v2.svg" width="48%" alt="bangladesh-kit" /></a>
-  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="./assets/card-ship-to-production-v2.svg" width="48%" alt="claude-code-ship-to-production" /></a>
+  <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="./assets/card-ship-to-production-v3.svg" width="48%" alt="claude-code-ship-to-production" /></a>
 </p>
 
 - **[bangladesh-kit](https://github.com/arcyntech/bangladesh-kit)**: zero-dependency npm toolkit for Bangladesh.
