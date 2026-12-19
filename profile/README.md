@@ -38,14 +38,14 @@
 ## 🌍 Open source
 
 <p align="center">
-  <a href="https://github.com/arcyntech/bangladesh-kit"><img src="./assets/card-bangladesh-kit-v2.svg" width="48%" alt="bangladesh-kit" /></a>
+  <a href="https://github.com/arcyntech/bangladesh-kit"><img src="./assets/card-bangladesh-kit-v3.svg" width="48%" alt="bangladesh-kit" /></a>
   <a href="https://github.com/arcyntech/claude-code-ship-to-production"><img src="./assets/card-ship-to-production-v3.svg" width="48%" alt="claude-code-ship-to-production" /></a>
 </p>
 
 - **[bangladesh-kit](https://github.com/arcyntech/bangladesh-kit)**: zero-dependency npm toolkit for Bangladesh.
   - `bd-taka`: ৳ lakh/crore formatting, plus amounts written out in English & বাংলা words.
   - `bd-phone`: +880 number checks and operator lookup.
-  - `bd-geo`: the 8 divisions and 64 districts.
+  - `bangladesh-geo`: the 8 divisions and 64 districts.
   - `bangladesh-mcp`: an MCP server so AI agents can use all three.
 - **[claude-code-ship-to-production](https://github.com/arcyntech/claude-code-ship-to-production)**: a Claude Code plugin of production-grade skills, subagents and commands for shipping web, mobile and desktop apps.
 
